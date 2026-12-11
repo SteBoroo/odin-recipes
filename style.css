@@ -1,3 +1,24 @@
+* {
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+
 .imeg {
     border: 2px solid black;
+}
+
+#title {
+    font-style: italic;
+    margin-left: 2em;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.home-list {
+    font-size: large; font-weight: 700;
+    margin-left: 1.5em;
+    width: max-content;
+    border: 0.2em solid rgb(193, 255, 193);
+    background-color: rgb(219, 255, 219);
+    padding: 1em 4em 1em 2em;
+    border-radius: 1em;
 }
